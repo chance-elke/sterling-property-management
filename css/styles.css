@@ -1027,6 +1027,15 @@ p + p {
   font-size: 0.78rem;
 }
 
+.footer-bottom a {
+  color: rgba(255, 255, 255, 0.62);
+  transition: color 0.2s ease;
+}
+
+.footer-bottom a:hover {
+  color: var(--white);
+}
+
 /* Animations */
 
 .reveal {

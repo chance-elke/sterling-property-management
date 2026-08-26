@@ -1,6 +1,10 @@
 # Sterling Property Management
 
-Static website for Sterling Property Management LLC, a full-service residential property management company.
+Website for [Sterling Property Management LLC](https://sterling-management.com), a full-service residential property management company.
+
+**Site:** [sterling-management.com](https://sterling-management.com)
+
+**GitHub Pages:** [chance-elke.github.io/sterling-property-management](https://chance-elke.github.io/sterling-property-management)
 
 ## Pages
 
